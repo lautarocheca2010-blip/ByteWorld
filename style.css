@@ -1,0 +1,166 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #101a25;
+  color: #e5f5ff;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+header {
+  height: 76px;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(120deg, #164f75, #18354d);
+  border-bottom: 2px solid #397d9f;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  background: linear-gradient(#80e4ff, #1682bc);
+  border: 2px solid #b8efff;
+  border-radius: 9px;
+  padding: 10px;
+  color: #092c43;
+  font-weight: bold;
+}
+
+h1 {
+  margin: 0;
+  letter-spacing: 3px;
+  font-size: 19px;
+}
+
+small {
+  color: #a8d9ee;
+  font-size: 10px;
+}
+
+button, .import-label {
+  padding: 11px;
+  border: 1px solid #4384a5;
+  border-radius: 6px;
+  background: #203b51;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+}
+
+button:hover, .import-label:hover {
+  background: #32617e;
+}
+
+main {
+  display: flex;
+  min-height: calc(100vh - 125px);
+}
+
+.tools {
+  width: 210px;
+  padding: 18px;
+  background: #172635;
+  border-right: 1px solid #34536a;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tools h2 {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #83cce9;
+}
+
+.tool {
+  text-align: left;
+}
+
+.tool.active {
+  background: #287fa7;
+  border-color: #91dfff;
+}
+
+hr {
+  width: 100%;
+  border-color: #34536a;
+}
+
+.import-label {
+  text-align: center;
+}
+
+.import-label input {
+  display: none;
+}
+
+.workspace {
+  flex: 1;
+  padding: 24px;
+  min-width: 0;
+}
+
+.map-header {
+  display: flex;
+  justify-content: space-between;
+  color: #8fcde8;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.canvas-container {
+  background: #080f17;
+  border: 2px solid #386782;
+  padding: 10px;
+  overflow: auto;
+  border-radius: 8px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  max-width: 768px;
+  height: auto;
+  image-rendering: pixelated;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.hint {
+  color: #91aabd;
+  font-size: 12px;
+}
+
+footer {
+  padding: 15px;
+  text-align: center;
+  background: #142332;
+  color: #7798ad;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 650px) {
+  main {
+    flex-direction: column;
+  }
+
+  .tools {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tools h2, .tools hr {
+    grid-column: 1 / -1;
+  }
+}
