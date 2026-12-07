@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ByteWorld — World Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <span class="logo">BW</span>
+      <div>
+        <h1>BYTEWORLD</h1>
+        <small>WORLD EDITOR 0.1 ALPHA</small>
+      </div>
+    </div>
+    <button id="export">Export Project ↓</button>
+  </header>
+
+  <main>
+    <aside class="tools">
+      <h2>TERRAIN</h2>
+
+      <button class="tool active" data-terrain="water">🌊 Water</button>
+      <button class="tool" data-terrain="grass">🌱 Grass</button>
+      <button class="tool" data-terrain="sand">🏜️ Sand</button>
+      <button class="tool" data-terrain="forest">🌲 Forest</button>
+      <button class="tool" data-terrain="mountain">⛰️ Mountain</button>
+      <button class="tool" data-terrain="erase">⌫ Eraser</button>
+
+      <hr>
+      <h2>PROJECT</h2>
+      <button id="clear">Clear map</button>
+      <button id="grid">Toggle grid</button>
+      <label class="import-label">
+        Import JSON
+        <input type="file" id="import" accept=".json">
+      </label>
+    </aside>
+
+    <section class="workspace">
+      <div class="map-header">
+        <span>UNTITLED WORLD</span>
+        <span>24 × 16 TILES</span>
+      </div>
+      <div class="canvas-container">
+        <canvas id="world" width="768" height="512"></canvas>
+      </div>
+      <p class="hint">Select a terrain and click or drag to paint.</p>
+    </section>
+  </main>
+
+  <footer>
+    SOUTH BYTE STUDIOS · BYTEWORLD · 2026
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
